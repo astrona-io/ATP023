@@ -1,0 +1,115 @@
+apiVersion: content.astrona.io/v1alpha1
+kind: TrainingPath
+metadata:
+  id: ATP023
+  slug: sigstore
+  title: "Sigstore"
+  description: >-
+    The Sigstore track: one course per domain — supply chain risks and the
+    Sigstore architecture, signing with cosign, keyless signing with Fulcio
+    and OIDC, auditing with the Rekor transparency log, gitsign and language
+    clients, and admission control with the Policy Controller — with
+    readings, ungraded playgrounds and graded hands-on labs that run on your
+    own computer with the Astrona CLI.
+  version: "0.1.0"
+  language: "en"
+  maturity: draft
+  authors:
+    - name: "Paris Nakita Kejser"
+      email: "paris@astrona.io"
+      company: "Astrona.io"
+  tags:
+    - "Sigstore"
+    - "Supply Chain Security"
+    - "Signing"
+    - "OpenSSF"
+  license: "Apache-2.0"
+
+spec:
+  audience: "Platform, security and release engineers who sign and verify software artifacts."
+  difficulty: "Intermediate"
+
+  # There is no official Sigstore certification exam. The domains and their
+  # weights below are Astrona's own.
+  examPreparation:
+    enabled: false
+
+  prerequisites:
+    - "Working knowledge of Kubernetes, kubectl and container images."
+    - "Basic knowledge of public-key cryptography and X.509 certificates."
+    - "A computer that can run the Astrona CLI with Docker or Podman, for the labs."
+
+  learningOutcomes:
+    - "Explain supply chain risks and how Sigstore's services work together."
+    - "Sign and verify images, blobs and attestations with cosign."
+    - "Sign keylessly with OIDC identities and verify the identity in the certificate."
+    - "Audit signing events and verify inclusion proofs in Rekor."
+    - "Sign Git commits with gitsign and verify signatures from Go and Python."
+    - "Enforce signature policies in Kubernetes with the Policy Controller."
+
+  stages:
+    - id: "ATP023-STG001"
+      title: "Fundamentals, Supply Chain Risks & Architecture"
+      description: "Software supply chain risks and SLSA, the Sigstore architecture (Cosign, Fulcio, Rekor, TSA, TUF), the public-good instance against private deployments, and the client tools and trust root."
+      weight: 10
+      maturity: draft
+      content:
+        - ref: ATS118
+          repository: "https://github.com/astrona-io/ATS118"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP023-STG002"
+      title: "Cosign Container & Blob Artifact Signing"
+      description: "Signing and verifying container images, blobs and SBOMs with cosign, in-toto attestations and SLSA provenance, key pairs and KMS keys, and the signature payload."
+      weight: 20
+      maturity: draft
+      content:
+        - ref: ATS119
+          repository: "https://github.com/astrona-io/ATS119"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP023-STG003"
+      title: "Keyless Signing With Fulcio & OIDC"
+      description: "How keyless signing works, OIDC identity tokens from CI and people, Fulcio's short-lived certificates and their identity fields, and keyless signing in GitHub Actions."
+      weight: 25
+      maturity: draft
+      content:
+        - ref: ATS120
+          repository: "https://github.com/astrona-io/ATS120"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP023-STG004"
+      title: "Immutable Auditing With The Rekor Transparency Log"
+      description: "The Rekor transparency log, Merkle trees, inclusion and consistency proofs, signed entry timestamps, searching and auditing entries, and Rekor v2."
+      weight: 15
+      maturity: draft
+      content:
+        - ref: ATS121
+          repository: "https://github.com/astrona-io/ATS121"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP023-STG005"
+      title: "Developer Tooling: Gitsign & Language Clients"
+      description: "Keyless Git commit signing with gitsign, and signing and verifying from code with sigstore-go and sigstore-python."
+      weight: 15
+      maturity: draft
+      content:
+        - ref: ATS122
+          repository: "https://github.com/astrona-io/ATS122"
+          path: "."
+          version: "0.1.0"
+
+    - id: "ATP023-STG006"
+      title: "Kubernetes Enforcement With Policy Controller"
+      description: "The Sigstore Policy Controller admission webhook, ClusterImagePolicy for key-based and keyless verification, identity matching, and blocking unsigned images."
+      weight: 15
+      maturity: draft
+      content:
+        - ref: ATS123
+          repository: "https://github.com/astrona-io/ATS123"
+          path: "."
+          version: "0.1.0"
