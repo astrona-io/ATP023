@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://astrona.io/courses/sigstore">
+    <img src="https://astrona.io/courses/sigstore/banner.svg" alt="Sigstore: course domains on Astrona" width="100%">
+  </a>
+</p>
+
 # ATP023 — Sigstore
 
 An Astrona **training path**: a course track that groups training series
