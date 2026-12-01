@@ -13,7 +13,7 @@ metadata:
     own computer with the Astrona CLI.
   version: "0.1.0"
   language: "en"
-  maturity: draft
+  maturity: alpha
   authors:
     - name: "Paris Nakita Kejser"
       email: "paris@astrona.io"
@@ -52,7 +52,7 @@ spec:
       title: "Fundamentals, Supply Chain Risks & Architecture"
       description: "Software supply chain risks and SLSA, the Sigstore architecture (Cosign, Fulcio, Rekor, TSA, TUF), the public-good instance against private deployments, and the client tools and trust root."
       weight: 10
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS118
           repository: "https://github.com/astrona-io/ATS118"
@@ -63,7 +63,7 @@ spec:
       title: "Cosign Container & Blob Artifact Signing"
       description: "Signing and verifying container images, blobs and SBOMs with cosign, in-toto attestations and SLSA provenance, key pairs and KMS keys, and the signature payload."
       weight: 20
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS119
           repository: "https://github.com/astrona-io/ATS119"
@@ -74,7 +74,7 @@ spec:
       title: "Keyless Signing With Fulcio & OIDC"
       description: "How keyless signing works, OIDC identity tokens from CI and people, Fulcio's short-lived certificates and their identity fields, and keyless signing in GitHub Actions."
       weight: 25
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS120
           repository: "https://github.com/astrona-io/ATS120"
@@ -85,7 +85,7 @@ spec:
       title: "Immutable Auditing With The Rekor Transparency Log"
       description: "The Rekor transparency log, Merkle trees, inclusion and consistency proofs, signed entry timestamps, searching and auditing entries, and Rekor v2."
       weight: 15
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS121
           repository: "https://github.com/astrona-io/ATS121"
@@ -96,7 +96,7 @@ spec:
       title: "Developer Tooling: Gitsign & Language Clients"
       description: "Keyless Git commit signing with gitsign, and signing and verifying from code with sigstore-go and sigstore-python."
       weight: 15
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS122
           repository: "https://github.com/astrona-io/ATS122"
@@ -107,7 +107,7 @@ spec:
       title: "Kubernetes Enforcement With Policy Controller"
       description: "The Sigstore Policy Controller admission webhook, ClusterImagePolicy for key-based and keyless verification, identity matching, and blocking unsigned images."
       weight: 15
-      maturity: draft
+      maturity: alpha
       content:
         - ref: ATS123
           repository: "https://github.com/astrona-io/ATS123"
